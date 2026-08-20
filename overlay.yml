@@ -1,0 +1,8 @@
+# Local overlay for dsh-skills-bridge testing.
+- insert:
+    - id: skills-bridge
+      name: /Users/Admin/Desktop/dsh-skills-bridge/index.js
+      config:
+        includeDefaultRoots: true
+        watch: true
+        providerName: claude-bridge

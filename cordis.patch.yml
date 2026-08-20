@@ -1,0 +1,14 @@
+# dsh-skills-bridge — mount Claude Code skills into DeepSeek Harness.
+- insert:
+    - id: skills-bridge
+      name: dsh-skills-bridge
+      config:
+        # Directories to scan for Claude-style skills (each subdirectory
+        # containing a SKILL.md). Relative paths resolve against cwd.
+        skillDirs: []
+        # Also scan the default roots (~/.claude/skills and ~/.agents/skills).
+        includeDefaultRoots: true
+        # Hot-reload when skill files change.
+        watch: true
+        # Provider label shown in the skill catalog.
+        providerName: claude-bridge
