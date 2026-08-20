@@ -2,6 +2,13 @@
 
 **把你的 Claude Code 技能带进 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) —— 零迁移，一个插件搞定。**
 
+[![dsh-plugin](https://img.shields.io/badge/topic-dsh--plugin-c9a96e)](https://github.com/topics/dsh-plugin)
+[![License: MIT](https://img.shields.io/badge/License-MIT-8ca8d9.svg)](LICENSE)
+
+![实测：Claude Code 技能经 claude-bridge 在 DeepSeek Harness 中被调用](assets/hero-verification.png)
+
+*真实会话（dsh v0.1.0-rc.8）：agent 列出技能目录 —— `pdf-report` 来自 `claude-bridge`（本插件），保留原始 `~/.claude/skills/` 路径；`using-superpowers` 则来自原生文件系统 provider。*
+
 如果你维护着 `~/.claude/skills/` 目录，你其实已经拥有一座技能库。本插件把它作为一等公民 `SkillProvider` 挂载进 DeepSeek Harness —— 每个 `SKILL.md` 都会被发现、frontmatter 自动转换成 DSH 格式，模型可以像调用原生技能一样调用它们。
 
 ```text
